@@ -16,10 +16,35 @@
   .lead { color: var(--text); font-size: 20px; font-weight: 600; margin: 24px 0; }
   footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--muted); }
   a { color: inherit; }
+  nav { display: flex; flex-wrap: wrap; gap: 4px 16px; padding-bottom: 16px; margin-bottom: 32px;
+        border-bottom: 1px solid var(--rule); font-size: 15px; }
+  nav a { color: var(--muted); text-decoration: none; padding: 4px 0; }
+  nav a[aria-current] { color: var(--text); font-weight: 600; }
+  article + article { margin-top: 64px; }
+  article:lang(ko), h1:lang(ja) { word-break: keep-all; }
+  article:lang(ja) { line-break: strict; }
+  /* With scripts on, one language shows at a time. Without them, all are listed and the menu jumps to each. */
+  .js article { display: none; }
+  .js article.shown { display: block; margin-top: 0; }
 </style>
+<script>document.documentElement.className = "js";</script>
 </head>
 <body>
 <main>
+  <nav aria-label="Language">
+    <a href="#en" lang="en">English</a>
+    <a href="#es" lang="es">Español</a>
+    <a href="#pt-BR" lang="pt-BR">Português</a>
+    <a href="#fr" lang="fr">Français</a>
+    <a href="#zh-Hant" lang="zh-Hant">繁體中文</a>
+    <a href="#zh-Hans" lang="zh-Hans">简体中文</a>
+    <a href="#ko" lang="ko">한국어</a>
+    <a href="#ja" lang="ja">日本語</a>
+    <a href="#id" lang="id">Bahasa Indonesia</a>
+    <a href="#ms" lang="ms">Bahasa Melayu</a>
+  </nav>
+
+  <article id="en" lang="en">
   <h1>Screenwise Privacy Policy</h1>
   <p>Last updated 16 November 2026</p>
   <p class="lead">Screenwise works entirely on your iPhone. Your screenshots, and everything Screenwise reads from them, never leave it.</p>
@@ -58,6 +83,416 @@
   <p>If this policy changes, the new version will be posted on this page with a new date. Questions: <a href="mailto:zulhilmirahmat@protonmail.com">zulhilmirahmat@protonmail.com</a>.</p>
 
   <footer><a href="./">Screenwise support</a></footer>
+  </article>
+
+  <article id="es" lang="es">
+  <h1>Política de privacidad de Screenwise</h1>
+  <p>Última actualización: 16 de noviembre de 2026</p>
+  <p class="lead">Screenwise funciona por completo en tu iPhone. Tus capturas, y todo lo que Screenwise lee en ellas, nunca salen de él.</p>
+
+  <h2>Sin IA en la nube</h2>
+  <p>Muchas apps de capturas envían tus capturas a servicios de IA en la nube para leerlas. Screenwise nunca lo hace. Las clasifica con reglas claras y con el reconocimiento de texto de Apple, ambos integrados en tu iPhone; en los iPhone con Apple Intelligence también puede consultar el modelo de Apple en el dispositivo, que funciona en el propio iPhone. Ninguna captura, ni nada de lo que se lea en ella, se sube jamás.</p>
+
+  <h2>Qué lee Screenwise</h2>
+  <p>Con tu permiso, Screenwise lee las capturas y las grabaciones de pantalla de tu fototeca con el reconocimiento de texto y las etiquetas de imagen de Apple, que funcionan en el dispositivo. En los iPhone con Apple Intelligence, el modelo de Apple en el dispositivo ayuda a clasificar las capturas sobre las que las reglas tienen dudas. Nada de esto usa internet.</p>
+
+  <h2>Qué guarda Screenwise</h2>
+  <p>En tu iPhone se guarda un resumen de cada captura (su tipo, sus fechas y su texto, con los números de tarjeta, códigos, contraseñas y datos similares ocultos) para que la app se abra al instante. No se incluye en las copias de seguridad y se borra cuando eliminas la app. Las imágenes nunca se copian, salvo a Vault si tú las mueves ahí.</p>
+
+  <h2>Carpetas</h2>
+  <p>Las carpetas que creas en Screenwise son álbumes de tu fototeca, dentro de una carpeta llamada Screenwise. Permanecen en Fotos, y en Fotos en iCloud si lo usas, como cualquier álbum que crees tú.</p>
+
+  <h2>Vault</h2>
+  <p>Las capturas que mueves a Vault se cifran con una clave que permanece en el llavero de tu iPhone y que requiere Face ID, Touch ID o tu código. No están en iCloud ni en las copias de seguridad.</p>
+
+  <h2>Qué envía Screenwise</h2>
+  <p>Nada. Screenwise no tiene cuentas, análisis, publicidad ni rastreo, y no contiene código de terceros que recopile datos. Solo se conecta a internet cuando tú abres un enlace o una app de mapas o calendario, y Fotos puede descargar una captura que tengas en iCloud.</p>
+
+  <h2>Compartir</h2>
+  <p>Cuando compartes con Screenwise, Share Guard primero revisa la captura en tu iPhone y quita los datos de ubicación y de la cámara de la copia que compartes. Qué compartes, y con quién, queda entre tú y la app con la que compartes.</p>
+
+  <h2>Compras</h2>
+  <p>Apple gestiona las compras a través del App Store. Screenwise solo sabe si Pro está desbloqueado.</p>
+
+  <h2>Recordatorios</h2>
+  <p>Si activas los recordatorios de vencimiento, se programan en tu iPhone y solo dicen cuántas capturas vencieron, nunca qué contienen.</p>
+
+  <h2>Menores</h2>
+  <p>Screenwise no recopila datos de nadie, tampoco de menores.</p>
+
+  <h2>Cambios y contacto</h2>
+  <p>Si esta política cambia, la nueva versión se publicará en esta página con una fecha nueva. Preguntas: <a href="mailto:zulhilmirahmat@protonmail.com">zulhilmirahmat@protonmail.com</a>.</p>
+
+  <footer><a href="./">Soporte de Screenwise (en inglés)</a></footer>
+  </article>
+
+  <article id="pt-BR" lang="pt-BR">
+  <h1>Política de privacidade do Screenwise</h1>
+  <p>Última atualização: 16 de novembro de 2026</p>
+  <p class="lead">O Screenwise funciona inteiramente no seu iPhone. Suas capturas de tela, e tudo o que o Screenwise lê nelas, nunca saem dele.</p>
+
+  <h2>Sem IA na nuvem</h2>
+  <p>Muitos apps de capturas enviam suas capturas de tela para serviços de IA na nuvem para serem lidas. O Screenwise nunca faz isso. Ele classifica com regras claras e com o reconhecimento de texto da Apple, ambos integrados ao seu iPhone; em iPhones com Apple Intelligence, também pode consultar o modelo da Apple no aparelho, que roda no próprio iPhone. Nenhuma captura, nem nada lido nela, é enviada.</p>
+
+  <h2>O que o Screenwise lê</h2>
+  <p>Com a sua permissão, o Screenwise lê as capturas de tela e as gravações de tela da sua fototeca usando o reconhecimento de texto e as etiquetas de imagem da Apple, que funcionam no aparelho. Em iPhones com Apple Intelligence, o modelo da Apple no aparelho ajuda a classificar as capturas sobre as quais as regras têm dúvida. Nada disso usa a internet.</p>
+
+  <h2>O que o Screenwise guarda</h2>
+  <p>Um resumo de cada captura (o tipo, as datas e o texto, com números de cartão, códigos, senhas e dados parecidos ocultos) é salvo no seu iPhone para que o app abra na hora. Ele não é incluído nos backups e é apagado quando você apaga o app. As imagens nunca são copiadas, exceto para o Vault, se você as mover para lá.</p>
+
+  <h2>Pastas</h2>
+  <p>As pastas que você cria no Screenwise são álbuns da sua fototeca, dentro de uma pasta chamada Screenwise. Elas ficam no app Fotos, e no Fotos do iCloud se você o usar, como qualquer álbum que você mesmo cria.</p>
+
+  <h2>O Vault</h2>
+  <p>As capturas que você move para o Vault são criptografadas com uma chave que fica nas Chaves do seu iPhone e exige Face ID, Touch ID ou seu código. Elas não ficam no iCloud nem nos backups.</p>
+
+  <h2>O que o Screenwise envia</h2>
+  <p>Nada. O Screenwise não tem contas, análises, publicidade nem rastreamento, e não contém código de terceiros que colete dados. Ele só acessa a internet quando você mesmo abre um link ou um app de mapas ou calendário, e o app Fotos pode baixar uma captura que você guarda no iCloud.</p>
+
+  <h2>Compartilhamento</h2>
+  <p>Quando você compartilha pelo Screenwise, o Share Guard primeiro verifica a captura no seu iPhone e remove os dados de localização e da câmera da cópia compartilhada. O que você compartilha, e com quem, fica entre você e o app com o qual você compartilha.</p>
+
+  <h2>Compras</h2>
+  <p>As compras são processadas pela Apple na App Store. O Screenwise só fica sabendo se o Pro está desbloqueado.</p>
+
+  <h2>Lembretes</h2>
+  <p>Se você ativar os lembretes de vencimento, eles são programados no seu iPhone e dizem apenas quantas capturas venceram, nunca o que há nelas.</p>
+
+  <h2>Crianças</h2>
+  <p>O Screenwise não coleta dados de ninguém, inclusive de crianças.</p>
+
+  <h2>Alterações e contato</h2>
+  <p>Se esta política mudar, a nova versão será publicada nesta página com uma nova data. Dúvidas: <a href="mailto:zulhilmirahmat@protonmail.com">zulhilmirahmat@protonmail.com</a>.</p>
+
+  <footer><a href="./">Suporte do Screenwise (em inglês)</a></footer>
+  </article>
+
+  <article id="fr" lang="fr">
+  <h1>Politique de confidentialité de Screenwise</h1>
+  <p>Dernière mise à jour : 16 novembre 2026</p>
+  <p class="lead">Screenwise fonctionne entièrement sur votre iPhone. Vos captures d’écran, et tout ce que Screenwise y lit, ne le quittent jamais.</p>
+
+  <h2>Aucune IA dans le nuage</h2>
+  <p>Beaucoup d’apps de captures envoient vos captures d’écran à des services d’IA dans le nuage pour les lire. Screenwise ne le fait jamais. L’app les trie avec des règles claires et la reconnaissance de texte d’Apple, toutes deux intégrées à votre iPhone. Sur les iPhone compatibles avec Apple Intelligence, elle peut aussi interroger le modèle d’Apple intégré à l’appareil, qui fonctionne sur l’iPhone lui-même. Aucune capture, ni rien de ce qui y est lu, n’est jamais téléversée.</p>
+
+  <h2>Ce que Screenwise lit</h2>
+  <p>Avec votre autorisation, Screenwise lit les captures et les enregistrements d’écran de votre photothèque à l’aide de la reconnaissance de texte et des étiquettes d’image d’Apple, qui fonctionnent sur l’appareil. Sur les iPhone compatibles avec Apple Intelligence, le modèle d’Apple intégré à l’appareil aide à trier les captures pour lesquelles les règles hésitent. Rien de tout cela n’utilise Internet.</p>
+
+  <h2>Ce que Screenwise conserve</h2>
+  <p>Un résumé de chaque capture (son type, ses dates et son texte, où les numéros de carte, les codes, les mots de passe et les détails semblables sont masqués) est enregistré sur votre iPhone pour que l’app s’ouvre instantanément. Il n’est pas inclus dans les sauvegardes et il est supprimé quand vous supprimez l’app. Les images ne sont jamais copiées, sauf dans Vault si vous les y déplacez.</p>
+
+  <h2>Dossiers</h2>
+  <p>Les dossiers que vous créez dans Screenwise sont des albums de votre photothèque, rangés dans un dossier nommé Screenwise. Ils restent dans Photos, et dans Photos iCloud si vous l’utilisez, comme tout album que vous créez vous-même.</p>
+
+  <h2>Vault</h2>
+  <p>Les captures que vous déplacez dans Vault sont chiffrées avec une clé qui reste dans le trousseau de votre iPhone et qui exige Face ID, Touch ID ou votre code. Elles ne se trouvent ni dans iCloud ni dans les sauvegardes.</p>
+
+  <h2>Ce que Screenwise envoie</h2>
+  <p>Rien. Screenwise n’a ni compte, ni analyse d’utilisation, ni publicité, ni suivi, et ne contient aucun code tiers qui recueille des données. L’app ne se connecte à Internet que lorsque vous ouvrez vous-même un lien ou une app de cartes ou de calendrier, et Photos peut télécharger une capture que vous conservez dans iCloud.</p>
+
+  <h2>Partage</h2>
+  <p>Quand vous partagez avec Screenwise, Share Guard vérifie d’abord la capture sur votre iPhone et retire de la copie partagée les données de localisation et d’appareil photo. Ce que vous partagez, et avec qui, reste entre vous et l’app avec laquelle vous partagez.</p>
+
+  <h2>Achats</h2>
+  <p>Les achats sont traités par Apple dans l’App Store. Screenwise sait seulement si Pro est déverrouillé.</p>
+
+  <h2>Rappels</h2>
+  <p>Si vous activez les rappels d’expiration, ils sont programmés sur votre iPhone et indiquent seulement combien de captures sont périmées, jamais ce qu’elles contiennent.</p>
+
+  <h2>Enfants</h2>
+  <p>Screenwise ne recueille aucune donnée sur qui que ce soit, y compris les enfants.</p>
+
+  <h2>Modifications et contact</h2>
+  <p>Si cette politique change, la nouvelle version sera publiée sur cette page avec une nouvelle date. Questions : <a href="mailto:zulhilmirahmat@protonmail.com">zulhilmirahmat@protonmail.com</a>.</p>
+
+  <footer><a href="./">Assistance Screenwise (en anglais)</a></footer>
+  </article>
+
+  <article id="zh-Hant" lang="zh-Hant">
+  <h1>Screenwise 隱私權政策</h1>
+  <p>最後更新：2026 年 11 月 16 日</p>
+  <p class="lead">Screenwise 完全在你的 iPhone 上運作。你的截圖，以及 Screenwise 從中讀取的一切，都不會離開你的 iPhone。</p>
+
+  <h2>不使用雲端 AI</h2>
+  <p>許多截圖 App 會把你的截圖傳送到雲端的 AI 服務來讀取，Screenwise 絕不這麼做。它使用明確的規則和 Apple 的文字辨識來分類，兩者都內建在你的 iPhone 中；在支援 Apple Intelligence 的 iPhone 上，還可以使用 Apple 的裝置端模型，該模型同樣在 iPhone 上執行。截圖和從中讀取的內容都不會上傳。</p>
+
+  <h2>Screenwise 會讀取什麼</h2>
+  <p>經你允許後，Screenwise 會使用 Apple 的裝置端文字辨識和影像標籤，讀取你照片圖庫中的截圖和螢幕錄影。在支援 Apple Intelligence 的 iPhone 上，Apple 的裝置端模型會協助分類規則無法確定的截圖。這些都不使用網路。</p>
+
+  <h2>Screenwise 會保留什麼</h2>
+  <p>每張截圖的摘要（類型、日期和文字，其中的卡號、驗證碼、密碼和類似資料都已遮蔽）會儲存在你的 iPhone 上，讓 App 能立即開啟。摘要不會包含在備份中，並會在你刪除 App 時一併刪除。除非你把圖片移到 Vault，否則圖片絕不會被複製。</p>
+
+  <h2>資料夾</h2>
+  <p>你在 Screenwise 建立的資料夾，是照片圖庫中的相簿，放在名為 Screenwise 的檔案夾裡。它們會保留在「照片」中；如果你使用 iCloud 照片，也會保留在那裡，就像你自己建立的任何相簿一樣。</p>
+
+  <h2>Vault 保險箱</h2>
+  <p>你移到 Vault 的截圖會經過加密，金鑰只保留在你 iPhone 的鑰匙圈中，並需要 Face ID、Touch ID 或你的密碼才能使用。這些截圖不會出現在 iCloud 或備份中。</p>
+
+  <h2>Screenwise 會傳送什麼</h2>
+  <p>什麼都不傳送。Screenwise 沒有帳號、沒有分析、沒有廣告，也沒有追蹤，而且不含任何會收集資料的第三方程式碼。只有在你自己開啟連結、地圖或行事曆 App 時才會連上網路；另外，「照片」可能會下載你存放在 iCloud 的截圖。</p>
+
+  <h2>分享</h2>
+  <p>當你透過 Screenwise 分享時，Share Guard 會先在你的 iPhone 上檢查截圖，並從分享的副本中移除位置和相機資料。分享什麼、分享給誰，是你和你所使用的分享 App 之間的事。</p>
+
+  <h2>購買</h2>
+  <p>購買由 Apple 透過 App Store 處理。Screenwise 只會知道 Pro 是否已解鎖。</p>
+
+  <h2>提醒</h2>
+  <p>如果你開啟過期提醒，提醒會在你的 iPhone 上排程，而且只會說明有幾張截圖過期，絕不顯示其中的內容。</p>
+
+  <h2>兒童</h2>
+  <p>Screenwise 不會收集任何人的資料，包括兒童。</p>
+
+  <h2>變更與聯絡</h2>
+  <p>如果本政策有所變更，新版本會連同新的日期公布在此頁面。如有疑問，請聯絡：<a href="mailto:zulhilmirahmat@protonmail.com">zulhilmirahmat@protonmail.com</a>。</p>
+
+  <footer><a href="./">Screenwise 支援（英文）</a></footer>
+  </article>
+
+  <article id="zh-Hans" lang="zh-Hans">
+  <h1>Screenwise 隐私政策</h1>
+  <p>最后更新：2026 年 11 月 16 日</p>
+  <p class="lead">Screenwise 完全在你的 iPhone 上运行。你的截图，以及 Screenwise 从中读取的一切，都不会离开你的 iPhone。</p>
+
+  <h2>不使用云端 AI</h2>
+  <p>许多截图 App 会把你的截图发送到云端的 AI 服务来读取，Screenwise 绝不这样做。它使用明确的规则和 Apple 的文字识别来分类，两者都内置在你的 iPhone 中；在支持 Apple 智能的 iPhone 上，还可以使用 Apple 的设备端模型，该模型同样在 iPhone 上运行。截图和从中读取的内容都不会上传。</p>
+
+  <h2>Screenwise 会读取什么</h2>
+  <p>经你允许后，Screenwise 会使用 Apple 的设备端文字识别和图像标签，读取你照片图库中的截图和屏幕录制。在支持 Apple 智能的 iPhone 上，Apple 的设备端模型会帮助分类规则无法确定的截图。这些都不使用网络。</p>
+
+  <h2>Screenwise 会保留什么</h2>
+  <p>每张截图的摘要（类型、日期和文字，其中的卡号、验证码、密码和类似信息都已遮盖）会存储在你的 iPhone 上，让 App 能立即打开。摘要不会包含在备份中，并会在你删除 App 时一并删除。除非你把图片移到 Vault，否则图片绝不会被复制。</p>
+
+  <h2>文件夹</h2>
+  <p>你在 Screenwise 创建的文件夹，是照片图库中的相簿，放在名为 Screenwise 的文件夹里。它们会保留在“照片”中；如果你使用 iCloud 照片，也会保留在那里，就像你自己创建的任何相簿一样。</p>
+
+  <h2>Vault 保险箱</h2>
+  <p>你移到 Vault 的截图会经过加密，密钥只保留在你 iPhone 的钥匙串中，并需要 Face ID、Touch ID 或你的密码才能使用。这些截图不会出现在 iCloud 或备份中。</p>
+
+  <h2>Screenwise 会发送什么</h2>
+  <p>什么都不发送。Screenwise 没有账户、没有分析、没有广告，也没有跟踪，而且不含任何会收集数据的第三方代码。只有在你自己打开链接、地图或日历 App 时才会连接网络；另外，“照片”可能会下载你存放在 iCloud 的截图。</p>
+
+  <h2>分享</h2>
+  <p>当你通过 Screenwise 分享时，Share Guard 会先在你的 iPhone 上检查截图，并从分享的副本中移除位置和相机信息。分享什么、分享给谁，是你和你所使用的分享 App 之间的事。</p>
+
+  <h2>购买</h2>
+  <p>购买由 Apple 通过 App Store 处理。Screenwise 只会知道 Pro 是否已解锁。</p>
+
+  <h2>提醒</h2>
+  <p>如果你打开过期提醒，提醒会在你的 iPhone 上安排，而且只会说明有几张截图过期，绝不显示其中的内容。</p>
+
+  <h2>儿童</h2>
+  <p>Screenwise 不会收集任何人的数据，包括儿童。</p>
+
+  <h2>变更与联系</h2>
+  <p>如果本政策有所变更，新版本会连同新的日期发布在此页面。如有疑问，请联系：<a href="mailto:zulhilmirahmat@protonmail.com">zulhilmirahmat@protonmail.com</a>。</p>
+
+  <footer><a href="./">Screenwise 支持（英文）</a></footer>
+  </article>
+
+  <article id="ko" lang="ko">
+  <h1>Screenwise 개인정보 처리방침</h1>
+  <p>최종 업데이트: 2026년 11월 16일</p>
+  <p class="lead">Screenwise는 전적으로 사용자의 iPhone에서 작동합니다. 스크린샷과 Screenwise가 스크린샷에서 읽은 모든 내용은 iPhone 밖으로 나가지 않습니다.</p>
+
+  <h2>클라우드 AI 없음</h2>
+  <p>많은 스크린샷 앱이 내용을 읽기 위해 스크린샷을 클라우드의 AI 서비스로 보냅니다. Screenwise는 절대 그렇게 하지 않습니다. iPhone에 내장된 명확한 규칙과 Apple의 문자 인식으로 분류하며, Apple Intelligence를 지원하는 iPhone에서는 iPhone 자체에서 실행되는 Apple의 온디바이스 모델도 활용할 수 있습니다. 스크린샷도, 거기서 읽은 내용도 절대 업로드되지 않습니다.</p>
+
+  <h2>Screenwise가 읽는 것</h2>
+  <p>사용자가 허용하면 Screenwise는 Apple의 온디바이스 문자 인식과 이미지 라벨을 사용해 사진 보관함의 스크린샷과 화면 기록을 읽습니다. Apple Intelligence를 지원하는 iPhone에서는 규칙만으로 확실하지 않은 스크린샷을 분류하는 데 Apple의 온디바이스 모델이 도움을 줍니다. 이 과정에서 인터넷은 전혀 사용되지 않습니다.</p>
+
+  <h2>Screenwise가 보관하는 것</h2>
+  <p>앱이 바로 열리도록 각 스크린샷의 요약(유형, 날짜, 그리고 카드 번호·인증번호·비밀번호 등의 정보를 가린 텍스트)이 iPhone에 저장됩니다. 요약은 백업에 포함되지 않으며 앱을 삭제하면 함께 삭제됩니다. 사용자가 Vault로 옮기는 경우를 제외하고 이미지는 절대 복사되지 않습니다.</p>
+
+  <h2>폴더</h2>
+  <p>Screenwise에서 만든 폴더는 사진 보관함의 앨범이며, Screenwise라는 폴더 안에 있습니다. 직접 만든 다른 앨범과 마찬가지로 사진 앱에 남고, iCloud 사진을 사용하면 iCloud 사진에도 남습니다.</p>
+
+  <h2>Vault 보관함</h2>
+  <p>Vault로 옮긴 스크린샷은 iPhone의 키체인에만 보관되는 키로 암호화되며, 열려면 Face ID, Touch ID 또는 암호가 필요합니다. iCloud나 백업에는 포함되지 않습니다.</p>
+
+  <h2>Screenwise가 보내는 것</h2>
+  <p>없습니다. Screenwise에는 계정, 분석, 광고, 추적이 없으며 데이터를 수집하는 타사 코드도 없습니다. 사용자가 직접 링크, 지도 앱 또는 캘린더 앱을 열 때만 인터넷에 연결되며, iCloud에 보관된 스크린샷은 사진 앱이 다운로드할 수 있습니다.</p>
+
+  <h2>공유</h2>
+  <p>Screenwise로 공유하면 Share Guard가 먼저 iPhone에서 스크린샷을 확인하고, 공유되는 사본에서 위치 및 카메라 정보를 제거합니다. 무엇을 누구와 공유하는지는 사용자와 공유에 사용하는 앱 사이의 일입니다.</p>
+
+  <h2>구매</h2>
+  <p>구매는 Apple이 App Store를 통해 처리합니다. Screenwise는 Pro가 잠금 해제되었는지만 알 수 있습니다.</p>
+
+  <h2>알림</h2>
+  <p>만료 알림을 켜면 알림은 iPhone에서 예약되며, 만료된 스크린샷의 개수만 알려 주고 내용은 절대 표시하지 않습니다.</p>
+
+  <h2>어린이</h2>
+  <p>Screenwise는 어린이를 포함해 누구의 데이터도 수집하지 않습니다.</p>
+
+  <h2>변경 및 문의</h2>
+  <p>이 방침이 변경되면 새 버전을 새 날짜와 함께 이 페이지에 게시합니다. 문의: <a href="mailto:zulhilmirahmat@protonmail.com">zulhilmirahmat@protonmail.com</a></p>
+
+  <footer><a href="./">Screenwise 지원(영어)</a></footer>
+  </article>
+
+  <article id="ja" lang="ja">
+  <h1>Screenwise プライバシーポリシー</h1>
+  <p>最終更新日：2026年11月16日</p>
+  <p class="lead">Screenwiseの処理は、すべてお使いのiPhone上で行われます。スクリーンショットも、Screenwiseがそこから読み取った内容も、iPhoneの外に出ることはありません。</p>
+
+  <h2>クラウドAIは不使用</h2>
+  <p>多くのスクリーンショットアプリは、読み取りのためにスクリーンショットをクラウド上のAIサービスへ送ります。Screenwiseは決して送りません。分類には、明確なルールとAppleの文字認識を使います。どちらもiPhoneに組み込まれています。Apple Intelligence対応のiPhoneでは、iPhone上で動作するAppleのオンデバイスモデルも利用できます。スクリーンショットも、そこから読み取った内容も、アップロードされることはありません。</p>
+
+  <h2>Screenwiseが読み取るもの</h2>
+  <p>お客様の許可を得たうえで、Appleのオンデバイスの文字認識と画像ラベルを使って、写真ライブラリのスクリーンショットと画面収録を読み取ります。Apple Intelligence対応のiPhoneでは、ルールだけでは判断しきれないスクリーンショットの分類を、Appleのオンデバイスモデルが補助します。いずれもインターネットは使いません。</p>
+
+  <h2>Screenwiseが保存するもの</h2>
+  <p>アプリをすぐに開けるように、各スクリーンショットの概要（種類、日付、およびカード番号・コード・パスワードなどを伏せた文字情報）をiPhoneに保存します。概要はバックアップに含まれず、アプリを削除すると一緒に削除されます。お客様がVaultに移動した場合を除き、画像がコピーされることはありません。</p>
+
+  <h2>フォルダ</h2>
+  <p>Screenwiseで作成したフォルダは、写真ライブラリ内のアルバムで、「Screenwise」という名前のフォルダに入っています。ご自身で作成したほかのアルバムと同じように「写真」に残り、iCloud写真をお使いの場合はiCloud写真にも残ります。</p>
+
+  <h2>Vault（保管庫）</h2>
+  <p>Vaultに移動したスクリーンショットは暗号化されます。鍵はiPhoneのキーチェーンに保管され、使用にはFace ID、Touch ID、またはパスコードが必要です。iCloudやバックアップには含まれません。</p>
+
+  <h2>Screenwiseが送信するもの</h2>
+  <p>ありません。Screenwiseにはアカウント、分析、広告、トラッキングがなく、データを収集する他社製のコードも含まれていません。インターネットに接続するのは、お客様ご自身がリンクや、マップまたはカレンダーのアプリを開いたときだけです。また、iCloudに保存されているスクリーンショットを「写真」がダウンロードすることがあります。</p>
+
+  <h2>共有</h2>
+  <p>Screenwiseから共有するときは、まずShare GuardがiPhone上でスクリーンショットを確認し、共有するコピーから位置情報とカメラ情報を取り除きます。何を誰と共有するかは、お客様と共有先のアプリとの間の事柄です。</p>
+
+  <h2>購入</h2>
+  <p>購入はAppleがApp Storeを通じて処理します。Screenwiseが知るのは、Proのロックが解除されているかどうかだけです。</p>
+
+  <h2>リマインダー</h2>
+  <p>期限切れのリマインダーをオンにすると、通知はiPhone上で予約されます。表示するのは期限切れになったスクリーンショットの件数だけで、内容は表示しません。</p>
+
+  <h2>お子様について</h2>
+  <p>Screenwiseは、お子様を含め、どなたのデータも収集しません。</p>
+
+  <h2>変更とお問い合わせ</h2>
+  <p>本ポリシーを変更する場合は、新しい日付とともにこのページに新しい版を掲載します。お問い合わせ：<a href="mailto:zulhilmirahmat@protonmail.com">zulhilmirahmat@protonmail.com</a></p>
+
+  <footer><a href="./">Screenwiseサポート（英語）</a></footer>
+  </article>
+
+  <article id="id" lang="id">
+  <h1>Kebijakan Privasi Screenwise</h1>
+  <p>Terakhir diperbarui: 16 November 2026</p>
+  <p class="lead">Screenwise bekerja sepenuhnya di iPhone Anda. Screenshot Anda, dan semua yang dibaca Screenwise darinya, tidak pernah keluar dari iPhone.</p>
+
+  <h2>Tanpa AI cloud</h2>
+  <p>Banyak app screenshot mengirim screenshot Anda ke layanan AI di cloud untuk dibaca. Screenwise tidak pernah melakukannya. App ini mengelompokkan dengan aturan yang jelas dan pengenalan teks dari Apple, keduanya sudah ada di iPhone Anda. Di iPhone dengan Apple Intelligence, app ini juga dapat memakai model Apple di perangkat, yang berjalan di iPhone itu sendiri. Screenshot dan apa pun yang dibaca darinya tidak pernah diunggah.</p>
+
+  <h2>Yang dibaca Screenwise</h2>
+  <p>Dengan izin Anda, Screenwise membaca screenshot dan rekaman layar di perpustakaan foto Anda memakai pengenalan teks dan label gambar dari Apple yang berjalan di perangkat. Di iPhone dengan Apple Intelligence, model Apple di perangkat membantu mengelompokkan screenshot yang belum dapat dipastikan oleh aturan. Semua ini tidak memakai internet.</p>
+
+  <h2>Yang disimpan Screenwise</h2>
+  <p>Ringkasan setiap screenshot (jenis, tanggal, dan teksnya, dengan nomor kartu, kode, kata sandi, dan detail serupa disamarkan) disimpan di iPhone Anda agar app langsung terbuka. Ringkasan ini tidak disertakan dalam cadangan dan dihapus saat Anda menghapus app. Gambar tidak pernah disalin, kecuali ke Vault jika Anda memindahkannya ke sana.</p>
+
+  <h2>Folder</h2>
+  <p>Folder yang Anda buat di Screenwise adalah album di perpustakaan foto Anda, di dalam folder bernama Screenwise. Folder tersebut tetap ada di app Foto, dan di Foto iCloud jika Anda memakainya, seperti album lain yang Anda buat sendiri.</p>
+
+  <h2>Vault</h2>
+  <p>Screenshot yang Anda pindahkan ke Vault dienkripsi dengan kunci yang tetap berada di Rantai Kunci iPhone Anda dan memerlukan Face ID, Touch ID, atau kode sandi Anda. Screenshot tersebut tidak ada di iCloud atau cadangan.</p>
+
+  <h2>Yang dikirim Screenwise</h2>
+  <p>Tidak ada. Screenwise tidak memiliki akun, analitik, iklan, atau pelacakan, dan tidak berisi kode pihak ketiga yang mengumpulkan data. App ini hanya terhubung ke internet saat Anda sendiri membuka tautan atau app peta atau kalender, dan app Foto mungkin mengunduh screenshot yang Anda simpan di iCloud.</p>
+
+  <h2>Berbagi</h2>
+  <p>Saat Anda berbagi lewat Screenwise, Share Guard lebih dulu memeriksa screenshot di iPhone Anda dan menghapus detail lokasi dan kamera dari salinan yang dibagikan. Apa yang Anda bagikan, dan dengan siapa, adalah urusan antara Anda dan app tujuan berbagi.</p>
+
+  <h2>Pembelian</h2>
+  <p>Pembelian ditangani oleh Apple melalui App Store. Screenwise hanya mengetahui apakah Pro sudah terbuka.</p>
+
+  <h2>Pengingat</h2>
+  <p>Jika Anda menyalakan pengingat kedaluwarsa, pengingat dijadwalkan di iPhone Anda dan hanya menyebut berapa banyak screenshot yang kedaluwarsa, tidak pernah isinya.</p>
+
+  <h2>Anak-anak</h2>
+  <p>Screenwise tidak mengumpulkan data dari siapa pun, termasuk anak-anak.</p>
+
+  <h2>Perubahan dan kontak</h2>
+  <p>Jika kebijakan ini berubah, versi barunya akan dimuat di halaman ini dengan tanggal baru. Pertanyaan: <a href="mailto:zulhilmirahmat@protonmail.com">zulhilmirahmat@protonmail.com</a>.</p>
+
+  <footer><a href="./">Dukungan Screenwise (dalam bahasa Inggris)</a></footer>
+  </article>
+
+  <article id="ms" lang="ms">
+  <h1>Dasar Privasi Screenwise</h1>
+  <p>Kemas kini terakhir: 16 November 2026</p>
+  <p class="lead">Screenwise berfungsi sepenuhnya pada iPhone anda. Tangkapan skrin anda, dan semua yang dibaca oleh Screenwise daripadanya, tidak pernah keluar dari iPhone.</p>
+
+  <h2>Tanpa AI awan</h2>
+  <p>Banyak app tangkapan skrin menghantar tangkapan skrin anda ke perkhidmatan AI di awan untuk dibaca. Screenwise tidak pernah berbuat demikian. App ini menyusun dengan peraturan yang jelas dan pengecaman teks Apple, kedua-duanya sudah terbina dalam iPhone anda. Pada iPhone dengan Apple Intelligence, app ini juga boleh menggunakan model Apple pada peranti, yang berjalan pada iPhone itu sendiri. Tangkapan skrin dan apa-apa yang dibaca daripadanya tidak pernah dimuat naik.</p>
+
+  <h2>Apa yang dibaca oleh Screenwise</h2>
+  <p>Dengan kebenaran anda, Screenwise membaca tangkapan skrin dan rakaman skrin dalam pustaka foto anda menggunakan pengecaman teks dan label imej Apple yang berjalan pada peranti. Pada iPhone dengan Apple Intelligence, model Apple pada peranti membantu menyusun tangkapan skrin yang tidak dapat dipastikan oleh peraturan. Semua ini tidak menggunakan internet.</p>
+
+  <h2>Apa yang disimpan oleh Screenwise</h2>
+  <p>Ringkasan setiap tangkapan skrin (jenis, tarikh dan teksnya, dengan nombor kad, kod, kata laluan dan butiran serupa disembunyikan) disimpan pada iPhone anda supaya app dapat dibuka serta-merta. Ringkasan ini tidak disertakan dalam sandaran dan dipadamkan apabila anda memadamkan app. Imej tidak pernah disalin, kecuali ke Vault jika anda memindahkannya ke sana.</p>
+
+  <h2>Folder</h2>
+  <p>Folder yang anda cipta dalam Screenwise ialah album dalam pustaka foto anda, di dalam folder bernama Screenwise. Folder itu kekal dalam app Foto, dan dalam Foto iCloud jika anda menggunakannya, seperti mana-mana album yang anda cipta sendiri.</p>
+
+  <h2>Vault</h2>
+  <p>Tangkapan skrin yang anda pindahkan ke Vault disulitkan dengan kunci yang kekal dalam Rantai Kunci iPhone anda dan memerlukan Face ID, Touch ID atau kod laluan anda. Tangkapan skrin itu tidak berada dalam iCloud atau sandaran.</p>
+
+  <h2>Apa yang dihantar oleh Screenwise</h2>
+  <p>Tiada. Screenwise tidak mempunyai akaun, analitis, iklan atau penjejakan, dan tidak mengandungi kod pihak ketiga yang mengumpul data. App ini hanya bersambung ke internet apabila anda sendiri membuka pautan atau app peta atau kalendar, dan app Foto mungkin memuat turun tangkapan skrin yang anda simpan dalam iCloud.</p>
+
+  <h2>Perkongsian</h2>
+  <p>Apabila anda berkongsi melalui Screenwise, Share Guard menyemak tangkapan skrin pada iPhone anda terlebih dahulu dan membuang butiran lokasi dan kamera daripada salinan yang dikongsi. Apa yang anda kongsi, dan dengan siapa, adalah antara anda dengan app yang anda gunakan untuk berkongsi.</p>
+
+  <h2>Pembelian</h2>
+  <p>Pembelian dikendalikan oleh Apple melalui App Store. Screenwise hanya mengetahui sama ada Pro telah dibuka.</p>
+
+  <h2>Peringatan</h2>
+  <p>Jika anda menghidupkan peringatan luput, peringatan dijadualkan pada iPhone anda dan hanya menyebut berapa banyak tangkapan skrin yang luput, tidak sekali-kali kandungannya.</p>
+
+  <h2>Kanak-kanak</h2>
+  <p>Screenwise tidak mengumpul data daripada sesiapa, termasuk kanak-kanak.</p>
+
+  <h2>Perubahan dan hubungan</h2>
+  <p>Jika dasar ini berubah, versi baharunya akan disiarkan di halaman ini dengan tarikh baharu. Pertanyaan: <a href="mailto:zulhilmirahmat@protonmail.com">zulhilmirahmat@protonmail.com</a>.</p>
+
+  <footer><a href="./">Sokongan Screenwise (dalam bahasa Inggeris)</a></footer>
+  </article>
 </main>
+<script>
+  // Shows the language in the address (privacy.html#ja), else the first of the visitor's languages that the
+  // page has, else English. Nothing is stored or sent.
+  (function () {
+    var articles = Array.prototype.slice.call(document.querySelectorAll("article"));
+    function find(tag) {
+      tag = tag.toLowerCase();
+      if (/^zh/.test(tag)) tag = /hant|-(tw|hk|mo)/.test(tag) ? "zh-hant" : "zh-hans";
+      if (/^pt/.test(tag)) tag = "pt-br";
+      if (/^in\b/.test(tag)) tag = "id";
+      return articles.filter(function (a) {
+        var id = a.id.toLowerCase();
+        return id === tag || id === tag.split("-")[0];
+      })[0];
+    }
+    function choose() {
+      var asked = find(location.hash.slice(1));
+      if (asked) return asked;
+      var wanted = navigator.languages || [navigator.language || "en"];
+      for (var i = 0; i < wanted.length; i++) {
+        var match = find(wanted[i]);
+        if (match) return match;
+      }
+      return articles[0];
+    }
+    function show() {
+      var chosen = choose();
+      articles.forEach(function (a) { a.classList.toggle("shown", a === chosen); });
+      document.querySelectorAll("nav a").forEach(function (link) {
+        if (link.lang === chosen.id) link.setAttribute("aria-current", "true");
+        else link.removeAttribute("aria-current");
+      });
+      document.documentElement.lang = chosen.id;
+      document.title = chosen.querySelector("h1").textContent;
+      window.scrollTo(0, 0);
+    }
+    window.addEventListener("hashchange", show);
+    show();
+  })();
+</script>
 </body>
 </html>
