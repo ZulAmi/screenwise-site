@@ -18,10 +18,35 @@
              color: var(--bg); text-decoration: none; font-weight: 600; }
   footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--muted); }
   a { color: inherit; }
+  nav { display: flex; flex-wrap: wrap; gap: 4px 16px; padding-bottom: 16px; margin-bottom: 32px;
+        border-bottom: 1px solid var(--rule); font-size: 15px; }
+  nav a { color: var(--muted); text-decoration: none; padding: 4px 0; }
+  nav a[aria-current] { color: var(--text); font-weight: 600; }
+  article + article { margin-top: 64px; }
+  article:lang(ko), h1:lang(ja) { word-break: keep-all; }
+  article:lang(ja) { line-break: strict; }
+  /* With scripts on, one language shows at a time. Without them, all are listed and the menu jumps to each. */
+  .js article { display: none; }
+  .js article.shown { display: block; margin-top: 0; }
 </style>
+<script>document.documentElement.className = "js";</script>
 </head>
 <body>
 <main>
+  <nav aria-label="Language">
+    <a href="#en" lang="en">English</a>
+    <a href="#es" lang="es">Español</a>
+    <a href="#pt-BR" lang="pt-BR">Português</a>
+    <a href="#fr" lang="fr">Français</a>
+    <a href="#zh-Hant" lang="zh-Hant">繁體中文</a>
+    <a href="#zh-Hans" lang="zh-Hans">简体中文</a>
+    <a href="#ko" lang="ko">한국어</a>
+    <a href="#ja" lang="ja">日本語</a>
+    <a href="#id" lang="id">Bahasa Indonesia</a>
+    <a href="#ms" lang="ms">Bahasa Melayu</a>
+  </nav>
+
+  <article id="en" lang="en">
   <h1>Screenwise Support</h1>
   <p class="lead">Your screenshots, sorted on your iPhone. No cloud AI, nothing uploaded.</p>
   <p>Questions, problems or ideas? Send an email.</p>
@@ -45,7 +70,291 @@
   <h2>The Vault</h2>
   <p>Vault screenshots are encrypted on this iPhone only and aren't in iCloud or backups. Before deleting the app or erasing your iPhone, open each one and choose Restore to Photos, or they'll be lost.</p>
 
-  <footer><a href="privacy.html">Privacy policy</a></footer>
+  <footer><a href="privacy.html#en">Privacy policy</a></footer>
+  </article>
+
+  <article id="es" lang="es">
+  <h1>Soporte de Screenwise</h1>
+  <p class="lead">Tus capturas, ordenadas en tu iPhone. Sin IA en la nube y sin subir nada.</p>
+  <p>¿Preguntas, problemas o ideas? Envía un correo.</p>
+  <a class="contact" href="mailto:zulhilmirahmat@protonmail.com">Escribir a soporte</a>
+
+  <h2>Screenwise no puede ver mis capturas</h2>
+  <p>Abre Configuración › Privacidad y seguridad › Fotos › Screenwise y elige Acceso completo. Screenwise las lee en tu iPhone y no sube nada.</p>
+
+  <h2>Algunas capturas no se leyeron</h2>
+  <p>Las capturas que solo están en iCloud primero las descarga Fotos. Screenwise las lee automáticamente la próxima vez que te conectes a Wi-Fi.</p>
+
+  <h2>¿Eliminar es definitivo?</h2>
+  <p>No. Las capturas que eliminas con Screenwise van al álbum Eliminados de Fotos, donde permanecen 30 días. iOS te pide confirmar cada eliminación.</p>
+
+  <h2>¿Dónde están mis carpetas?</h2>
+  <p>Cada carpeta es un álbum de Fotos, dentro de una carpeta llamada Screenwise, así que también puedes verlas en la app Fotos. Eliminar una carpeta quita el álbum, no las capturas que contiene.</p>
+
+  <h2>Restaurar Screenwise Pro</h2>
+  <p>En un iPhone nuevo, o después de reinstalar la app, abre en Screenwise Configuración › Obtener Screenwise Pro y toca Restaurar compras. Pro se comparte con tu grupo de Compartir en familia.</p>
+
+  <h2>Vault</h2>
+  <p>Las capturas de Vault están cifradas solo en este iPhone y no están en iCloud ni en las copias de seguridad. Antes de eliminar la app o borrar tu iPhone, abre cada una y elige Restaurar en Fotos; si no, se perderán.</p>
+
+  <footer><a href="privacy.html#es">Política de privacidad</a></footer>
+  </article>
+
+  <article id="pt-BR" lang="pt-BR">
+  <h1>Suporte do Screenwise</h1>
+  <p class="lead">Suas capturas, organizadas no seu iPhone. Sem IA na nuvem e sem enviar nada.</p>
+  <p>Dúvidas, problemas ou ideias? Envie um e-mail.</p>
+  <a class="contact" href="mailto:zulhilmirahmat@protonmail.com">Escrever para o suporte</a>
+
+  <h2>O Screenwise não consegue ver minhas capturas</h2>
+  <p>Abra Ajustes › Privacidade e Segurança › Fotos › Screenwise e escolha Acesso Total. O Screenwise lê as capturas no seu iPhone e não envia nada.</p>
+
+  <h2>Algumas capturas não foram lidas</h2>
+  <p>As capturas que estão só no iCloud são baixadas primeiro pelo app Fotos. O Screenwise as lê automaticamente na próxima vez que você estiver no Wi-Fi.</p>
+
+  <h2>Apagar é definitivo?</h2>
+  <p>Não. As capturas que você apaga pelo Screenwise vão para Apagados, no app Fotos, onde ficam por 30 dias. O iOS pede que você confirme cada exclusão.</p>
+
+  <h2>Onde estão minhas pastas?</h2>
+  <p>Cada pasta é um álbum no app Fotos, dentro de uma pasta chamada Screenwise, então você também pode vê-las no app Fotos. Apagar uma pasta remove o álbum, não as capturas que estão nele.</p>
+
+  <h2>Restaurar o Screenwise Pro</h2>
+  <p>Em um iPhone novo, ou depois de reinstalar o app, abra no Screenwise Ajustes › Obter o Screenwise Pro e toque em Restaurar compras. O Pro é compartilhado com o seu grupo do Compartilhamento Familiar.</p>
+
+  <h2>O Vault</h2>
+  <p>As capturas do Vault ficam criptografadas somente neste iPhone e não estão no iCloud nem nos backups. Antes de apagar o app ou o conteúdo do iPhone, abra cada uma e escolha Restaurar no app Fotos; caso contrário, elas serão perdidas.</p>
+
+  <footer><a href="privacy.html#pt-BR">Política de privacidade</a></footer>
+  </article>
+
+  <article id="fr" lang="fr">
+  <h1>Assistance Screenwise</h1>
+  <p class="lead">Vos captures, triées sur votre iPhone. Aucune IA dans le nuage, aucun téléversement.</p>
+  <p>Des questions, des problèmes ou des idées ? Envoyez un courriel.</p>
+  <a class="contact" href="mailto:zulhilmirahmat@protonmail.com">Écrire à l’assistance</a>
+
+  <h2>Screenwise ne voit pas mes captures</h2>
+  <p>Ouvrez Réglages › Confidentialité et sécurité › Photos › Screenwise et choisissez Accès complet. Screenwise les lit sur votre iPhone et ne téléverse rien.</p>
+
+  <h2>Certaines captures n’ont pas été lues</h2>
+  <p>Les captures conservées uniquement dans iCloud sont d’abord téléchargées par Photos. Screenwise les lit automatiquement la prochaine fois que vous êtes connecté au Wi-Fi.</p>
+
+  <h2>La suppression est-elle définitive ?</h2>
+  <p>Non. Les captures que vous supprimez avec Screenwise vont dans l’album Suppressions récentes (ou Supprimées récemment) de Photos, où elles restent 30 jours. iOS vous demande de confirmer chaque suppression.</p>
+
+  <h2>Où sont mes dossiers ?</h2>
+  <p>Chaque dossier est un album dans Photos, à l’intérieur d’un dossier nommé Screenwise. Vous pouvez donc aussi les voir dans l’app Photos. Supprimer un dossier retire l’album, pas les captures qu’il contient.</p>
+
+  <h2>Restaurer Screenwise Pro</h2>
+  <p>Sur un nouvel iPhone, ou après avoir réinstallé l’app, ouvrez dans Screenwise Réglages › Obtenir Screenwise Pro et touchez Restaurer les achats. Pro est partagé avec votre groupe de partage familial.</p>
+
+  <h2>Vault</h2>
+  <p>Les captures de Vault sont chiffrées uniquement sur cet iPhone et ne se trouvent ni dans iCloud ni dans les sauvegardes. Avant de supprimer l’app ou d’effacer votre iPhone, ouvrez-les une par une et choisissez Restaurer dans Photos, sinon elles seront perdues.</p>
+
+  <footer><a href="privacy.html#fr">Politique de confidentialité</a></footer>
+  </article>
+
+  <article id="zh-Hant" lang="zh-Hant">
+  <h1>Screenwise 支援</h1>
+  <p class="lead">你的截圖，就在你的 iPhone 上整理好。不使用雲端 AI，也不上傳任何內容。</p>
+  <p>有疑問、遇到問題或有想法嗎？歡迎寄電子郵件。</p>
+  <a class="contact" href="mailto:zulhilmirahmat@protonmail.com">寄信給支援</a>
+
+  <h2>Screenwise 看不到我的截圖</h2>
+  <p>打開「設定」›「隱私權與安全性」›「照片」› Screenwise，然後選擇「完整取用權限」。Screenwise 會在你的 iPhone 上讀取截圖，不會上傳任何內容。</p>
+
+  <h2>有些截圖沒有被讀取</h2>
+  <p>只存放在 iCloud 的截圖，會先由「照片」下載。下次連上 Wi-Fi 時，Screenwise 就會自動讀取。</p>
+
+  <h2>刪除後就無法復原嗎？</h2>
+  <p>不會。透過 Screenwise 刪除的截圖會移到「照片」的「最近刪除」，並保留 30 天。每次刪除 iOS 都會請你確認。</p>
+
+  <h2>我的資料夾在哪裡？</h2>
+  <p>每個資料夾都是「照片」中的相簿，放在名為 Screenwise 的資料夾裡，所以在「照片」App 中也看得到。刪除資料夾只會移除相簿，不會刪除其中的截圖。</p>
+
+  <h2>回復 Screenwise Pro</h2>
+  <p>在新的 iPhone 上或重新安裝後，請在 Screenwise 中打開「設定」›「取得 Screenwise Pro」，然後點一下「回復購買」。Pro 會與你的「家人共享」群組共享。</p>
+
+  <h2>Vault 保險箱</h2>
+  <p>Vault 中的截圖只在這部 iPhone 上加密儲存，不會出現在 iCloud 或備份中。刪除 App 或清除 iPhone 之前，請逐一打開截圖並選擇「還原到『照片』」，否則截圖將會遺失。</p>
+
+  <footer><a href="privacy.html#zh-Hant">隱私權政策</a></footer>
+  </article>
+
+  <article id="zh-Hans" lang="zh-Hans">
+  <h1>Screenwise 支持</h1>
+  <p class="lead">你的截图，就在你的 iPhone 上整理好。不使用云端 AI，也不上传任何内容。</p>
+  <p>有疑问、遇到问题或有想法吗？欢迎发送电子邮件。</p>
+  <a class="contact" href="mailto:zulhilmirahmat@protonmail.com">发邮件给支持</a>
+
+  <h2>Screenwise 看不到我的截图</h2>
+  <p>打开“设置”>“隐私与安全”>“照片”> Screenwise，然后选择“完全访问”。Screenwise 会在你的 iPhone 上读取截图，不会上传任何内容。</p>
+
+  <h2>有些截图没有被读取</h2>
+  <p>只存放在 iCloud 的截图，会先由“照片”下载。下次连接 Wi-Fi 时，Screenwise 就会自动读取。</p>
+
+  <h2>删除后就无法恢复吗？</h2>
+  <p>不会。通过 Screenwise 删除的截图会移到“照片”的“最近删除”，并保留 30 天。每次删除 iOS 都会请你确认。</p>
+
+  <h2>我的文件夹在哪里？</h2>
+  <p>每个文件夹都是“照片”中的相簿，放在名为 Screenwise 的文件夹里，所以在“照片”App 中也能看到。删除文件夹只会移除相簿，不会删除其中的截图。</p>
+
+  <h2>恢复 Screenwise Pro</h2>
+  <p>在新的 iPhone 上或重新安装后，请在 Screenwise 中打开“设置”>“获取 Screenwise Pro”，然后轻点“恢复购买”。Pro 会与你的“家人共享”群组共享。</p>
+
+  <h2>Vault 保险箱</h2>
+  <p>Vault 中的截图只在这台 iPhone 上加密存储，不会出现在 iCloud 或备份中。删除 App 或抹掉 iPhone 之前，请逐一打开截图并选择“恢复到‘照片’”，否则截图将会丢失。</p>
+
+  <footer><a href="privacy.html#zh-Hans">隐私政策</a></footer>
+  </article>
+
+  <article id="ko" lang="ko">
+  <h1>Screenwise 지원</h1>
+  <p class="lead">스크린샷을 iPhone에서 바로 정리합니다. 클라우드 AI도, 업로드도 없습니다.</p>
+  <p>질문이나 문제, 아이디어가 있으신가요? 이메일을 보내 주세요.</p>
+  <a class="contact" href="mailto:zulhilmirahmat@protonmail.com">지원팀에 이메일 보내기</a>
+
+  <h2>Screenwise에서 내 스크린샷이 보이지 않아요</h2>
+  <p>설정 › 개인정보 보호 및 보안 › 사진 › Screenwise를 열고 ‘전체 접근’을 선택하세요. Screenwise는 iPhone에서 스크린샷을 읽으며 아무것도 업로드하지 않습니다.</p>
+
+  <h2>일부 스크린샷을 읽지 못했어요</h2>
+  <p>iCloud에만 있는 스크린샷은 사진 앱이 먼저 다운로드합니다. 다음에 Wi-Fi에 연결되면 Screenwise가 자동으로 읽습니다.</p>
+
+  <h2>삭제하면 바로 완전히 사라지나요?</h2>
+  <p>아니요. Screenwise로 삭제한 스크린샷은 사진 앱의 ‘최근 삭제된 항목’으로 이동해 30일 동안 보관됩니다. 삭제할 때마다 iOS가 확인을 요청합니다.</p>
+
+  <h2>내 폴더는 어디에 있나요?</h2>
+  <p>각 폴더는 사진 앱의 Screenwise 폴더 안에 있는 앨범이므로 사진 앱에서도 볼 수 있습니다. 폴더를 삭제하면 앨범만 없어지고 그 안의 스크린샷은 삭제되지 않습니다.</p>
+
+  <h2>Screenwise Pro 복원</h2>
+  <p>새 iPhone이거나 앱을 다시 설치했다면 Screenwise에서 설정 › Screenwise Pro 구매를 열고 ‘구매 복원’을 탭하세요. Pro는 가족 공유 그룹과 함께 사용할 수 있습니다.</p>
+
+  <h2>Vault 보관함</h2>
+  <p>Vault의 스크린샷은 이 iPhone에만 암호화되어 저장되며 iCloud나 백업에는 포함되지 않습니다. 앱을 삭제하거나 iPhone을 지우기 전에 스크린샷을 하나씩 열어 ‘사진 앱으로 복원’을 선택하세요. 그렇게 하지 않으면 스크린샷이 사라집니다.</p>
+
+  <footer><a href="privacy.html#ko">개인정보 처리방침</a></footer>
+  </article>
+
+  <article id="ja" lang="ja">
+  <h1>Screenwiseサポート</h1>
+  <p class="lead">スクリーンショットを、iPhone上で整理。クラウドAIは使わず、何もアップロードしません。</p>
+  <p>ご質問、不具合、ご意見がありましたら、メールでお送りください。</p>
+  <a class="contact" href="mailto:zulhilmirahmat@protonmail.com">サポートにメールを送る</a>
+
+  <h2>Screenwiseにスクリーンショットが表示されない</h2>
+  <p>「設定」›「プライバシーとセキュリティ」›「写真」›「Screenwise」を開き、「フルアクセス」を選択してください。ScreenwiseはiPhone上で読み取り、何もアップロードしません。</p>
+
+  <h2>一部のスクリーンショットが読み取られない</h2>
+  <p>iCloudだけに保存されているスクリーンショットは、先に「写真」がダウンロードします。次にWi-Fiに接続したときに、Screenwiseが自動で読み取ります。</p>
+
+  <h2>削除すると元に戻せませんか？</h2>
+  <p>いいえ。Screenwiseで削除したスクリーンショットは「写真」の「最近削除した項目」に移り、30日間残ります。削除のたびにiOSが確認を求めます。</p>
+
+  <h2>フォルダはどこにありますか？</h2>
+  <p>各フォルダは「写真」のアルバムで、「Screenwise」という名前のフォルダに入っています。そのため「写真」アプリでも見られます。フォルダを削除するとアルバムはなくなりますが、中のスクリーンショットは削除されません。</p>
+
+  <h2>Screenwise Proを復元する</h2>
+  <p>新しいiPhoneをお使いの場合や、アプリを再インストールした場合は、Screenwiseで「設定」›「Screenwise Proを入手」を開き、「購入を復元」をタップしてください。Proはファミリー共有グループで共有できます。</p>
+
+  <h2>Vault（保管庫）</h2>
+  <p>Vaultのスクリーンショットは、このiPhone上だけに暗号化して保存され、iCloudやバックアップには含まれません。アプリを削除したりiPhoneを消去したりする前に、1枚ずつ開いて「『写真』に戻す」を選択してください。そうしないと失われます。</p>
+
+  <footer><a href="privacy.html#ja">プライバシーポリシー</a></footer>
+  </article>
+
+  <article id="id" lang="id">
+  <h1>Dukungan Screenwise</h1>
+  <p class="lead">Screenshot Anda, dirapikan di iPhone Anda. Tanpa AI cloud, tidak ada yang diunggah.</p>
+  <p>Ada pertanyaan, masalah, atau ide? Kirim email.</p>
+  <a class="contact" href="mailto:zulhilmirahmat@protonmail.com">Kirim email ke dukungan</a>
+
+  <h2>Screenwise tidak bisa melihat screenshot saya</h2>
+  <p>Buka Pengaturan › Privasi &amp; Keamanan › Foto › Screenwise, lalu pilih Akses Penuh. Screenwise membacanya di iPhone Anda dan tidak mengunggah apa pun.</p>
+
+  <h2>Beberapa screenshot tidak terbaca</h2>
+  <p>Screenshot yang hanya tersimpan di iCloud diunduh dulu oleh app Foto. Screenwise membacanya otomatis saat Anda terhubung ke Wi-Fi lagi.</p>
+
+  <h2>Apakah penghapusan bersifat permanen?</h2>
+  <p>Tidak. Screenshot yang Anda hapus lewat Screenwise masuk ke Baru Dihapus di app Foto dan tetap ada di sana selama 30 hari. iOS meminta Anda mengonfirmasi setiap penghapusan.</p>
+
+  <h2>Di mana folder saya?</h2>
+  <p>Setiap folder adalah album di app Foto, di dalam folder bernama Screenwise, jadi Anda juga dapat melihatnya di app Foto. Menghapus folder akan menghapus albumnya, bukan screenshot di dalamnya.</p>
+
+  <h2>Memulihkan Screenwise Pro</h2>
+  <p>Di iPhone baru, atau setelah memasang ulang app, buka Pengaturan › Dapatkan Screenwise Pro di Screenwise, lalu ketuk Pulihkan pembelian. Pro dibagikan dengan grup Keluarga Berbagi Anda.</p>
+
+  <h2>Vault</h2>
+  <p>Screenshot di Vault dienkripsi hanya di iPhone ini dan tidak ada di iCloud atau cadangan. Sebelum menghapus app atau menghapus isi iPhone, buka satu per satu dan pilih Pulihkan ke Foto. Jika tidak, screenshot tersebut akan hilang.</p>
+
+  <footer><a href="privacy.html#id">Kebijakan privasi</a></footer>
+  </article>
+
+  <article id="ms" lang="ms">
+  <h1>Sokongan Screenwise</h1>
+  <p class="lead">Tangkapan skrin anda, disusun pada iPhone anda. Tanpa AI awan, tiada apa-apa yang dimuat naik.</p>
+  <p>Ada soalan, masalah atau idea? Hantar e-mel.</p>
+  <a class="contact" href="mailto:zulhilmirahmat@protonmail.com">E-mel sokongan</a>
+
+  <h2>Screenwise tidak dapat melihat tangkapan skrin saya</h2>
+  <p>Buka Tetapan › Privasi &amp; Keselamatan › Foto › Screenwise dan pilih Akses Penuh. Screenwise membacanya pada iPhone anda dan tidak memuat naik apa-apa.</p>
+
+  <h2>Sesetengah tangkapan skrin tidak dibaca</h2>
+  <p>Tangkapan skrin yang hanya disimpan dalam iCloud dimuat turun oleh app Foto terlebih dahulu. Screenwise membacanya secara automatik apabila anda menggunakan Wi-Fi nanti.</p>
+
+  <h2>Adakah pemadaman itu kekal?</h2>
+  <p>Tidak. Tangkapan skrin yang anda padam melalui Screenwise dipindahkan ke Terbaru Dipadam dalam app Foto dan kekal di sana selama 30 hari. iOS meminta anda mengesahkan setiap pemadaman.</p>
+
+  <h2>Di manakah folder saya?</h2>
+  <p>Setiap folder ialah album dalam app Foto, di dalam folder bernama Screenwise, jadi anda juga boleh melihatnya dalam app Foto. Memadam folder akan membuang albumnya, bukan tangkapan skrin di dalamnya.</p>
+
+  <h2>Memulihkan Screenwise Pro</h2>
+  <p>Pada iPhone baharu, atau selepas memasang semula app, buka Tetapan › Dapatkan Screenwise Pro dalam Screenwise dan ketik Pulihkan pembelian. Pro dikongsi dengan kumpulan Perkongsian Keluarga anda.</p>
+
+  <h2>Vault</h2>
+  <p>Tangkapan skrin dalam Vault disulitkan pada iPhone ini sahaja dan tidak berada dalam iCloud atau sandaran. Sebelum memadam app atau memadamkan kandungan iPhone anda, buka setiap satu dan pilih Pulihkan ke Foto. Jika tidak, ia akan hilang.</p>
+
+  <footer><a href="privacy.html#ms">Dasar privasi</a></footer>
+  </article>
 </main>
+<script>
+  // Shows the language in the address (#ja), else the first of the visitor's languages that the
+  // page has, else English. Nothing is stored or sent.
+  (function () {
+    var articles = Array.prototype.slice.call(document.querySelectorAll("article"));
+    function find(tag) {
+      tag = tag.toLowerCase();
+      if (/^zh/.test(tag)) tag = /hant|-(tw|hk|mo)/.test(tag) ? "zh-hant" : "zh-hans";
+      if (/^pt/.test(tag)) tag = "pt-br";
+      if (/^in\b/.test(tag)) tag = "id";
+      return articles.filter(function (a) {
+        var id = a.id.toLowerCase();
+        return id === tag || id === tag.split("-")[0];
+      })[0];
+    }
+    function choose() {
+      var asked = find(location.hash.slice(1));
+      if (asked) return asked;
+      var wanted = navigator.languages || [navigator.language || "en"];
+      for (var i = 0; i < wanted.length; i++) {
+        var match = find(wanted[i]);
+        if (match) return match;
+      }
+      return articles[0];
+    }
+    function show() {
+      var chosen = choose();
+      articles.forEach(function (a) { a.classList.toggle("shown", a === chosen); });
+      document.querySelectorAll("nav a").forEach(function (link) {
+        if (link.lang === chosen.id) link.setAttribute("aria-current", "true");
+        else link.removeAttribute("aria-current");
+      });
+      document.documentElement.lang = chosen.id;
+      document.title = chosen.querySelector("h1").textContent;
+      window.scrollTo(0, 0);
+    }
+    window.addEventListener("hashchange", show);
+    show();
+  })();
+</script>
 </body>
 </html>
